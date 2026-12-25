@@ -10,6 +10,18 @@ I'm a high school senior in Frisco, Texas. I build software for markets, researc
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/manesh1x/flash-crash"><img src="images/crash.png" alt="Screenshot of flash-crash"></a>
+      <h3><a href="https://github.com/manesh1x/flash-crash">flash-crash</a></h3>
+      A working stock exchange, and the $4 billion order that broke the real one in 2010.<br><b><a href="https://manesh1x.github.io/flash-crash/">Break the market</a></b><br><sub>C++, WebAssembly</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/manesh1x/agentic-workflow"><img src="images/agentic.png" alt="Screenshot of agentic-workflow"></a>
+      <h3><a href="https://github.com/manesh1x/agentic-workflow">agentic-workflow</a></h3>
+      AI agents that do four of my chores, and a checker with no AI in it that tests their facts.<br><b><a href="https://manesh1x.github.io/agentic-workflow/">Try to fool the checker</a></b><br><sub>Python, JavaScript</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/manesh1x/darwin-desk"><img src="images/darwin.png" alt="Screenshot of darwin-desk"></a>
       <h3><a href="https://github.com/manesh1x/darwin-desk">darwin-desk</a></h3>
       A desk that reads news and writes its own trading rules, then fires the ones that stop working.<br><b><a href="https://manesh1x.github.io/darwin-desk/">Type it a headline</a></b><br><sub>Python</sub>
